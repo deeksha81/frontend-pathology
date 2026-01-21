@@ -1,0 +1,290 @@
+.homescreen{
+    width : 100%;
+    display: flex;
+    flex-direction: column;
+    
+
+}
+
+.introhomescreen{
+    width: 100%;
+    background-color: #009d93;
+
+}
+
+.imghomescreenlog{
+    display: flex;
+    width: 100%;
+}
+
+.imgdiv{
+    width: 50%;
+    
+    padding: 40px 60px 40px 150px;
+}
+
+.intropart{
+    width: 60%;
+    
+    padding: 40px 100px;
+}
+
+.lablogohomescreen{
+    width:11000%;
+    height: 100px;
+    border-radius: 5px;
+}
+.titlemini{
+    font-size: 24px;
+}
+.titlemajor{
+    font-size:32px;
+
+}
+
+.description1{
+    margin-bottom: 20px;
+}
+
+.topbtnsdiv{
+    display: flex;
+    margin-top: 20px;
+
+}
+
+.btns-div{
+    width:122px;
+    border: 1px solid;
+    font-size: 17px;
+    margin-right: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 32px;
+    cursor: pointer;
+    background: linear-gradient (#03887f 0 0 ) var(--p,0) / var(--p,0) no-repeat;
+
+    transition: 0.8s, background-position 0s;
+}
+
+.btns-div:hover{
+        background-color: rgb(12, 187, 187);
+       --p: 100%;
+        color:black;
+}
+
+.testhomescreen{
+    width: 100%;
+    border-top: 1px solid rgb(184, 229 ,229);
+    display: flex;
+
+}
+.leftparttest{
+    width: 25%;
+    
+    padding: 20px 20px 0px 20px;
+}
+
+.totaltest{
+    font-size: 22px;
+    font-weight: 470;
+    padding-left: 10px;
+}
+
+.testnamediv{
+    border: 1px solid rgb(184, 229 ,229);
+    height: 270px;
+    overflow-y: auto;
+}
+.testnametitle{
+    height: 40px;
+    display: flex;
+    align-items: center;
+    padding: 0px 10px;
+    cursor: pointer;
+     background: linear-gradient (#3ac6bc 0 0 ) var(--p,0) / var(--p,0) no-repeat;
+     font-size:  19px;
+     font-weight: 450;
+    transition: 0.8s, background-position 0s;
+}
+
+.testnametitle:hover{
+    background-color: rgb(12, 187, 187);
+       --p: 100%;
+        color:black;
+
+}
+
+.rightparttest{
+    padding-top: 20px;
+    width: 75%;
+    font-size: 19px ;
+
+    border: 1px solid rgb(184,229,229);
+    padding-left: 10px;
+}
+
+.bottomrightpart{
+    border-top: 1px solid rgb(184,229,229);
+    padding-top: 10px;
+        height: 200px;
+      overflow-y: auto;
+    
+}
+
+.topbottomrightpart{
+    font-size: 16px;
+    
+}
+
+.bottombottomtoprightpart{
+    display: flex;
+    padding-top: 10px;
+
+}
+
+.bottomrightpartleftside{
+    width: 40%;
+    
+    padding: 20px;
+
+}
+.bottomrightpartrightside{
+     width: 60%;
+     
+}
+
+.detailsblock{
+    font-size: 16px;
+}
+.bottomrightimg{
+    width: 50%;
+}
+
+.spancolorchange{
+    color: #08c4c4;
+}
+
+
+
+
+
+  
+  
+
+/* ---------- send mail button ---------- */
+
+.sendemailbutton {
+   width:122px;
+    border: 1px solid;
+    font-size: 17px;
+    margin-right: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 32px;
+    cursor: pointer;
+    background: linear-gradient (#03887f 0 0 ) var(--p,0) / var(--p,0) no-repeat;
+
+    transition: 0.8s, background-position 0s;
+}
+
+.sendemailbutton:hover {
+ background-color: rgb(12, 187, 187);
+       --p: 100%;
+        color:black;
+}
+/* ---------- contact form ---------- */
+
+.contactHomeScreen {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.contactformtitle {
+  font-size: 32px;
+  margin-bottom: 20px;
+  font-weight: 600;
+  color: #222;
+}
+
+/* form box */
+.contactform {
+  display: flex;
+  flex-direction: column;
+  width: 40%;
+  padding: 30px 20px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  margin-bottom: 50px;
+  background: linear-gradient(to bottom,#bae1e1);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* input wrapper */
+.inputfields {
+  display: flex;
+  flex-direction: column;
+  width: 90%;
+  gap:15px;
+
+}
+
+/* inputs */
+.inputfieldBox {
+  height: 60px;
+  padding: 8px 10px;
+  
+  border-radius: 5px;
+  margin-bottom: 15px;
+  font-size: 14px;
+  background-color :#067575;
+}
+
+.inputfieldbox:focus {
+  outline: none;
+  border-color: #0cbbbb;
+}
+
+/* textarea */
+.inputtextareamsg {
+  border: 1px solid #9fdcdc;
+  resize: none;
+  margin-bottom: 15px;
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.inputtextareamsg:focus {
+  outline: none;
+  border-color: #0cbbbb;
+}
+
+.inputtextareamsg::placeholder {
+  color: #555;
+}
+
+/* ---------- send mail button ---------- */
+
+
+
+/* ---------- responsive ---------- */
+
+@media (max-width: 768px) {
+  .contactform {
+    width: 90%;
+  }
+
+  .inputfields {
+    width: 100%;
+  }
+
+  .sendemailbutton {
+    width: 50%;
+  }
+}
