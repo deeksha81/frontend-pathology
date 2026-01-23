@@ -1,8 +1,53 @@
 import React from 'react'
+import './footer.css';
+
 
 const Footer = () => {
   return (
-    <div>Footer</div>
+    <div className='footer'>
+      <div className='ColFooter'>
+        <a className='footer-anchor' href='a'>option1</a>
+        <a className='footer-anchor' href='a'>option1</a>
+        <a className='footer-anchor' href='a'>option1</a>
+        <a className='footer-anchor' href='a'>option1</a>
+        <a className='footer-anchor' href='a'>option1</a>
+      
+
+        </div>
+
+
+        <div className='ColFooter'>
+        <a className='footer-anchor' href='a'>option1</a>
+        <a className='footer-anchor' href='a'>option1</a>
+        <a className='footer-anchor' href='a'>option1</a>
+        <a className='footer-anchor' href='a'>option1</a>
+        <a className='footer-anchor' href='a'>option1</a>
+      
+
+
+
+        </div>
+
+     <div className='ColFooter'>
+        <a className='footer-anchor' href='a'>option1</a>
+        <a className='footer-anchor' href='a'>option1</a>
+        <a className='footer-anchor' href='a'>option1</a>
+        <a className='footer-anchor' href='a'>option1</a>
+        <a className='footer-anchor' href='a'>option1</a>
+
+
+
+     </div>
+
+
+
+
+
+
+
+
+
+    </div>
   )
 }
 
